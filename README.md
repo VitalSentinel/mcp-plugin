@@ -6,7 +6,7 @@ Ask your AI assistant what broke on your site. [VitalSentinel](https://www.vital
 - Page changes, Site Health crawl issues, Core Web Vitals and Lighthouse runs
 - Server logs with Googlebot and AI crawler hits, Web Analytics, form and uptime monitoring
 
-The server is remote, at `https://mcp.vitalsentinel.com/mcp` (streamable HTTP, OAuth). The plugin holds configuration and four skills. It runs no code on your machine and contains no API key.
+The server is remote, at `https://mcp.vitalsentinel.com/mcp` (streamable HTTP, OAuth). The plugin holds configuration and skills. It runs no code on your machine and contains no API key.
 
 ## Before you start
 
@@ -71,10 +71,31 @@ Any client that supports remote MCP servers with OAuth can use `https://mcp.vita
 
 | Skill | What it does |
 |---|---|
-| weekly-performance-review | Vitals, uptime and traffic against the preceding period |
+| weekly-performance-review | Core Web Vitals, uptime and traffic against the preceding period |
 | investigate-traffic-drop | Matches a traffic drop against indexing, robots.txt, search and uptime |
-| core-web-vitals-triage | Worst pages by LCP and INP, with where the time goes |
-| incident-postmortem | One timeline of an outage from all monitors |
+| core-web-vitals-triage | Worst pages by LCP, INP and CLS, with where the time goes |
+| incident-postmortem | One timeline of an outage from uptime checks, synthetic tests, JavaScript errors and alerts |
+| ai-crawler-review | Which AI crawlers fetched your pages, and which were blocked |
+| indexing-drop-check | Pages that dropped out of Google, and what changed on them |
+| googlebot-crawl-errors | Googlebot errors by site section, from your server logs |
+| release-check | What changed on your key pages since the last release |
+| page-change-audit | Noindex, canonical and title changes on watched pages |
+| robots-txt-review | What robots.txt changes block, for Google and AI crawlers |
+| search-console-opportunities | Google Search Console queries and pages worth improving |
+| site-health-triage | Which crawl issues to fix first, and whether fixes worked |
+| sitemap-health-check | Failing sitemap files and broken or unindexed sitemap URLs |
+| crawl-budget-review | Where Googlebot wastes crawling |
+| monthly-client-report | Last month's traffic, search, conversions, Core Web Vitals and uptime |
+| new-domain-onboarding-check | What a new domain still needs before it is fully monitored |
+| lighthouse-regression-check | Which Lighthouse results got worse, when and why |
+| alert-rule-setup | Alert rules for the problems you want to hear about |
+| ssl-expiry-check | Certificates and domain names about to expire |
+| uptime-sla-report | Availability, downtime and outages against an SLA target |
+| form-conversion-drop | Why a form gets fewer submissions |
+| conversion-funnel-review | Where conversions come from and where visitors drop off |
+| javascript-error-triage | Which JavaScript errors affect the most visits |
+| crux-vs-rum-comparison | Google's CrUX field data next to your own measurements |
+| site-migration-check | Redirects, indexing, robots.txt and sitemaps around a move |
 
 ## Links
 

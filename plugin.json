@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "vitalsentinel",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "SEO and website monitoring for Google and AI search: indexing, page changes, Google and AI crawlers, Core Web Vitals and Google Search Console data from your VitalSentinel domains.",
   "author": {
     "name": "VitalSentinel",

@@ -1,0 +1,11 @@
+{
+  "name": "vitalsentinel",
+  "version": "1.0.0",
+  "description": "SEO and website monitoring for Google and AI search: indexing, page changes, Google and AI crawlers, Core Web Vitals and Google Search Console data from your VitalSentinel domains.",
+  "mcpServers": {
+    "vitalsentinel": {
+      "url": "https://mcp.vitalsentinel.com/mcp",
+      "type": "http"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "vitalsentinel",
+  "displayName": "VitalSentinel",
+  "version": "1.0.0",
+  "description": "SEO and website monitoring for Google and AI search: indexing, page changes, Google and AI crawlers, Core Web Vitals and Google Search Console data from your VitalSentinel domains.",
+  "author": {
+    "name": "VitalSentinel",
+    "email": "support@vitalsentinel.com",
+    "url": "https://www.vitalsentinel.com"
+  },
+  "homepage": "https://docs.vitalsentinel.com/mcp/introduction",
+  "license": "MIT",
+  "keywords": ["seo", "core web vitals", "uptime", "indexing", "monitoring", "analytics"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://docs.vitalsentinel.com/mcp/introduction",
+  "supportUrl": "https://www.vitalsentinel.com/contact",
+  "privacyPolicyUrl": "https://www.vitalsentinel.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.vitalsentinel.com/terms-and-conditions"
+}

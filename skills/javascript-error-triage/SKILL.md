@@ -10,7 +10,7 @@ Find the ids with `list_workspaces` and `list_domains`. Ask for the domain if un
 1. `get_rum_error_trend` via `read_rum` with `start_date` and `end_date` as timestamps: whether errors are rising, and in `summary.data_through` how far the data reaches.
 2. `get_rum_error_groups` via `read_rum` with the same dates, `status: "unfixed"`, `sort_by: "visits"` and `sort_dir: "desc"`: message, occurrences, affected sessions and `key`.
 3. `get_rum_error_problem` via `read_rum` with `key` and the same dates for the top 5: the pages, browsers and devices affected.
-4. `get_rum_errors` via `read_rum` with `kind` set to the group's `kind`, turning HTML entities such as `&#x27;` back into characters, and the same dates (a window of at most 30 days), for stack traces, file and line.
+4. `get_rum_errors` via `read_rum` with `kind` set to the group's `kind`, with any HTML entities turned back into characters, and the same dates (a window of at most 30 days), for stack traces, file and line.
 
 Report the errors ranked by affected sessions, with pages, browsers, the likely cause read from the stack trace and a proposed fix, which is a hypothesis until it is measured.
 

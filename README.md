@@ -65,7 +65,7 @@ Start Grok Build with a clone of this repository as a plugin: `grok --plugin-dir
 
 ### Kiro
 
-[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=vitalsentinel&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.vitalsentinel.com%2Fmcp%22%7D)
+[Add to Kiro](https://kiro.dev/launch/mcp/add?name=vitalsentinel&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.vitalsentinel.com%2Fmcp%22%7D)
 
 ### Gemini CLI
 

@@ -169,7 +169,7 @@ Most read tools take an `operation`, and `get_operation_help` documents each one
 | `read_crawled_pages` | Server logs by page: what bots crawl, how often, site sections, and one page in detail. |
 | `read_crawl_budget` | Crawl budget from server logs: wasted crawling, duplicate URLs, errors to fix, URLs bots gave up on, crawl drops, and what outages and certificate changes did to crawling. |
 | `read_ai_crawlers` | AI crawlers and assistants (GPTBot, ClaudeBot, PerplexityBot and others) in server logs: activity, what each AI company takes and sends back, and whether they obey robots.txt. |
-| `compare_crawl_data` | Server logs joined with other data: does crawling turn into clicks and visits, which sitemap or orphan URLs are not crawled, and whether bots follow robots.txt. |
+| `compare_crawl_data` | Server logs joined with other data: does crawling turn into clicks and visits, uncrawled sitemap URLs, crawled orphan URLs, and whether bots follow robots.txt. |
 | `get_operation_help` | The full contract of one tool or operation: what it answers, units, time window, limits, what it does not cover, every parameter and every result field. |
 
 ## Links

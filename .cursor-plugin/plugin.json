@@ -9,5 +9,6 @@
   },
   "homepage": "https://docs.vitalsentinel.com/mcp/introduction",
   "license": "MIT",
+  "logo": "assets/logo.png",
   "keywords": ["seo", "core web vitals", "uptime", "indexing", "monitoring", "analytics"]
 }

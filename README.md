@@ -14,68 +14,9 @@ You need a VitalSentinel account with at least one monitored domain. Tool calls 
 
 When you connect, a browser opens: sign in, choose which workspaces to share and review the permissions. A browser sign-in is **not read-only**. The assistant can also change and delete monitoring settings such as alert rules, permanently delete notifications, and start checks that use credits, within what your workspace role allows. You can revoke the connection at any time under Connected apps in your account settings.
 
-## Install
+## Connect
 
-### Claude
-
-On claude.ai or Claude Desktop, go to **Customize** > **Connectors** > **Add custom connector** and enter `https://mcp.vitalsentinel.com/mcp`.
-
-### Claude Code
-
-```bash
-claude mcp add --transport http vitalsentinel https://mcp.vitalsentinel.com/mcp
-```
-
-Then run `/mcp` and sign in. To get the skills too, load a clone of this repository with `claude --plugin-dir <folder>`.
-
-### Cline
-
-In Cline, open **MCP Servers** > **Remote Servers** and add `https://mcp.vitalsentinel.com/mcp`, or put this in `cline_mcp_settings.json`:
-
-```json
-{
-  "mcpServers": {
-    "vitalsentinel": {
-      "type": "streamableHttp",
-      "url": "https://mcp.vitalsentinel.com/mcp"
-    }
-  }
-}
-```
-
-Keep `type`: without it Cline falls back to legacy SSE. Cline then asks you to sign in to VitalSentinel.
-
-### Cursor
-
-Add the server to `~/.cursor/mcp.json`:
-
-```json
-{
-  "mcpServers": {
-    "vitalsentinel": {
-      "url": "https://mcp.vitalsentinel.com/mcp"
-    }
-  }
-}
-```
-
-### Grok Build
-
-Start Grok Build with a clone of this repository as a plugin: `grok --plugin-dir <folder>`.
-
-### Kiro
-
-[Add to Kiro](https://kiro.dev/launch/mcp/add?name=vitalsentinel&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.vitalsentinel.com%2Fmcp%22%7D)
-
-### Gemini CLI
-
-```bash
-gemini extensions install https://github.com/VitalSentinel/mcp-plugin
-```
-
-### Other clients
-
-Any client that supports remote MCP servers with OAuth can use `https://mcp.vitalsentinel.com/mcp`. [Connect a client](https://docs.vitalsentinel.com/mcp/connecting) covers more clients and API keys.
+[Connect a client](https://docs.vitalsentinel.com/mcp/connecting) has the steps for each assistant.
 
 ## Example questions
 

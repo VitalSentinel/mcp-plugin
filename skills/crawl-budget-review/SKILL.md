@@ -12,7 +12,7 @@ Find the ids with `list_workspaces` and `list_domains`. Ask for the domain if un
 3. `get_duplicate_url_crawl` via `read_crawl_budget` with `start_date` and `end_date` as dates for the same window: trailing slash and capitalisation duplicates, counted over all bots, not only Googlebot. Capitalisation groups are only candidates.
 4. `get_urls_to_fix` via `read_crawl_budget` with the step 2 timestamps, `tab: "redirected"` and `bot_id: ["googlebot"]`: redirects still being crawled.
 5. `get_gave_up_report` via `read_crawl_budget` with the step 2 timestamps and `bot_id: ["googlebot"]`: requests the bot abandoned before the answer arrived. When `capability.state` is `not_recorded`, say abandoned requests are not measured, never that there were none. Otherwise `list_gave_up_urls` via `read_crawl_budget` with the same parameters for the pages.
-6. `get_crawl_budget_roi` via `compare_crawl_and_search` with `start_date` and `end_date` as dates: sections crawled heavily that earn few clicks (`crawl_drain`). Read `quadrant_reliable` and `coverage.gsc_property_linked`.
+6. `get_crawl_budget_roi` via `compare_crawl_data` with `start_date` and `end_date` as dates: sections crawled heavily that earn few clicks (`crawl_drain`). Read `quadrant_reliable` and `coverage.gsc_property_linked`.
 
 Report the sources of waste ranked by hits, each with examples and a fix. Do not promise that less waste means faster indexing.
 

@@ -150,19 +150,16 @@ Most read tools take an `operation`, and `get_operation_help` documents each one
 | `manage_forms` | Track, change or delete forms, set alerts, or replace the webhook URL (the old one stops). |
 | `read_overview` | Start here for a general question about a site: one summary across all modules for a domain, for its crawl, or for a single URL. |
 | `read_domain_setup` | How a domain is set up in VitalSentinel: ownership verification, plan limits, which modules deliver data, tracking snippet settings, timeline annotations, API credits and our own crawler. |
-| `read_uptime` | Uptime monitoring: is the site up, availability, incidents and downtime, and the checker configuration. |
-| `read_response_times` | Server response times measured by the uptime checks: trend, slow checks, per-phase timing. |
+| `read_uptime` | Uptime monitoring: is the site up, availability, incidents and downtime, server response times, and the checker configuration. |
 | `read_certificates` | SSL/TLS certificates and domain registration: status, expiry dates and history. |
 | `read_crux` | Core Web Vitals from the Chrome UX Report (Google field data, LCP, INP, CLS): current values, trends, distributions, period comparison and tracked pages. |
 | `read_synthetic_tests` | Lab performance tests (Lighthouse): scores, results, trends, opportunities and test setup. |
-| `read_rum` | Real User Monitoring: Core Web Vitals measured on the site's own visitors, by page, device, country and engagement. |
-| `diagnose_rum` | Why real visitors get slow or broken pages: LCP, INP, CLS and TTFB breakdowns, rage clicks and JavaScript errors. |
+| `read_rum` | Real User Monitoring on the site's own visitors: Core Web Vitals by page, device and country, why pages are slow, rage clicks and JavaScript errors. |
 | `read_web_analytics` | Web analytics: visitors, page views, traffic sources, audience, top pages, authors, custom events and live activity. |
 | `read_conversions` | Conversions: goals, funnels, forms, e-commerce revenue and products, and why they moved. |
 | `read_search_performance` | Google Search Console performance for web search, Discover, News, images, video and Google AI data (ai_search, ai_discover: no queries or position): clicks, impressions, CTR, position by query, page, topic, country, device. |
 | `read_indexing` | Google indexing: which URLs are indexed, why the others are not, what changed, and the URL inspection plan. |
-| `read_robots_txt` | robots.txt: the current file, which crawlers it blocks, URL tests, draft simulation and AI bot rules. |
-| `read_robots_txt_history` | robots.txt over time: versions, changes and their impact, validation, reliability and notes. |
+| `read_robots_txt` | robots.txt: the current file, which crawlers it blocks, URL tests, draft simulation and AI bot rules, plus older versions, changes and their impact. |
 | `read_sitemaps` | XML sitemaps: status, files, URLs, changes, checks, and URLs that conflict with robots.txt. |
 | `read_site_health` | Site Health crawl: the score, technical SEO issues found on pages, their evidence and affected pages, and crawl settings. |
 | `read_page_changes` | Page monitoring: what changed on watched pages, stored page versions and change trends. |
@@ -172,8 +169,7 @@ Most read tools take an `operation`, and `get_operation_help` documents each one
 | `read_crawled_pages` | Server logs by page: what bots crawl, how often, site sections, and one page in detail. |
 | `read_crawl_budget` | Crawl budget from server logs: wasted crawling, duplicate URLs, errors to fix, URLs bots gave up on, crawl drops, and what outages and certificate changes did to crawling. |
 | `read_ai_crawlers` | AI crawlers and assistants (GPTBot, ClaudeBot, PerplexityBot and others) in server logs: activity, what each AI company takes and sends back, and whether they obey robots.txt. |
-| `compare_crawl_and_search` | Server logs joined with Google Search Console and web analytics: does crawling turn into clicks and visits. |
-| `compare_crawl_and_site_files` | Server logs joined with sitemaps and robots.txt: uncrawled and orphan URLs, and whether bots follow the rules. |
+| `compare_crawl_data` | Server logs joined with other data: does crawling turn into clicks and visits, which sitemap or orphan URLs are not crawled, and whether bots follow robots.txt. |
 | `get_operation_help` | The full contract of one tool or operation: what it answers, units, time window, limits, what it does not cover, every parameter and every result field. |
 
 ## Links
